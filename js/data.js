@@ -13,6 +13,7 @@ const DATA = {
    "yt": "mQLLr-PBhp8",
    "fw": "https://fwinc.lnk.to/QGmKvV",
    "id": "7c4d91f0",
+   "cq": "あんスタ！！の看板曲？",
    "r": "ぶらんどにゅーすたーず"
   },
   {
@@ -27,6 +28,7 @@ const DATA = {
    "yt": "-SzjxI3XnuM",
    "fw": "https://fwinc.lnk.to/QGmKvV",
    "id": "1bdb68b7",
+   "cq": "コロナ禍に公開された曲？",
    "r": "うぉーくうぃずゆあすまいる"
   },
   {
@@ -48,6 +50,7 @@ const DATA = {
    "yt": "n1rBcszDmWg",
    "fw": "https://fwinc.lnk.to/Pe5Ldc",
    "id": "3a51861e",
+   "cq": "冒頭は北斗のパートから始まる？",
    "r": "りべりおんすたー"
   },
   {
@@ -69,6 +72,7 @@ const DATA = {
    "yt": "2ZPq0MPvKqc",
    "fw": "https://fwinc.lnk.to/Pe5Ldc",
    "id": "e3e6d12d",
+   "cq": "真の「先生も」の振付が可愛い？",
    "r": "ちぇりーはっぴーすとりーむ"
   },
   {
@@ -90,6 +94,7 @@ const DATA = {
    "yt": "Mj6nVLipVqU",
    "fw": "https://fwinc.lnk.to/s2CixC",
    "id": "ada71e54",
+   "cq": "ワンダーランドが始まる？",
    "r": "じょいふるぼっくす"
   },
   {
@@ -111,6 +116,7 @@ const DATA = {
    "yt": "D1CHKP-Rw9Y",
    "fw": "https://fwinc.lnk.to/s2CixC",
    "id": "952fef04",
+   "cq": "バトンを振りかざす？",
    "r": "のうさぎまーち"
   },
   {
@@ -130,6 +136,7 @@ const DATA = {
    "yt": "2NxfMs3yyKg",
    "fw": "https://fwinc.lnk.to/15PCxk",
    "id": "d3d69c4d",
+   "cq": "お砂糖とスパイスの奇跡のコラボレーション？",
    "r": "しゅがーすぱいすほうていしき"
   },
   {
@@ -149,6 +156,7 @@ const DATA = {
    "yt": "-Z-hgUnoR_s",
    "fw": "https://fwinc.lnk.to/15PCxk",
    "id": "4c3e507d",
+   "cq": "雑技団がお出迎えする？",
    "r": "かんげいとぅういんくざつぎだん"
   },
   {
@@ -171,6 +179,7 @@ const DATA = {
    "yt": "2tgxgX_mLq8",
    "fw": "https://fwinc.lnk.to/RcBT8O",
    "id": "d80d9227",
+   "cq": "流星隊の伝統曲？",
    "r": "ゆめのさきりゅうせいたいか"
   },
   {
@@ -193,6 +202,7 @@ const DATA = {
    "yt": "jI-ooGSKNQQ",
    "fw": "https://fwinc.lnk.to/RcBT8O",
    "id": "084c8bfd",
+   "cq": "メテオレンジャーが出動する？",
    "r": "てんかむてきめておれんじゃー"
   },
   {
@@ -213,6 +223,7 @@ const DATA = {
    "yt": "rTgVWlNAqoI",
    "fw": "https://fwinc.lnk.to/xZrijR",
    "id": "572a8a7a",
+   "cq": "百花繚乱の紅月夜だ？",
    "r": "ひゃっかりょうらんあかつきよ"
   },
   {
@@ -234,6 +245,7 @@ const DATA = {
    "yt": "-o_GHje_9fc",
    "fw": "https://fwinc.lnk.to/CMJ56f",
    "id": "c182a65d",
+   "cq": "剣舞がかっこよすぎる？",
    "r": "ひゃっかりょうらんあかつきよ"
   },
   {
@@ -253,6 +265,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/xZrijR",
    "id": "2d3d3985",
+   "cq": "花燈に寄せた恋文？",
    "r": "はなあかりのこいふみ"
   },
   {
@@ -295,6 +308,7 @@ const DATA = {
    "yt": "sZzpjGKaIjE",
    "fw": "https://fwinc.lnk.to/gmJqLa",
    "id": "a04ea2c0",
+   "cq": "子猫がダンスする？",
    "r": "れいんぼーさーかす"
   },
   {
@@ -359,6 +373,7 @@ const DATA = {
    "yt": "zNc6xrd6ydE",
    "fw": "https://fwinc.lnk.to/8JkLLO",
    "id": "ede3f55c",
+   "cq": "コーレスが楽しい？",
    "r": "めろでぃーいんざだーく"
   },
   {
@@ -422,6 +437,7 @@ const DATA = {
    "yt": "zGg3-f-ImKE",
    "fw": "https://fwinc.lnk.to/quSsAB",
    "id": "26c26920",
+   "cq": "季節が虹色にめぐる？",
    "r": "にじいろのしーずんず"
   },
   {
@@ -464,6 +480,7 @@ const DATA = {
    "yt": "1u6DYkxkyOc",
    "fw": "https://fwinc.lnk.to/EgXkXa",
    "id": "dd734d7c",
+   "cq": "あんさんぶるノーツが消える？",
    "r": "ねおさんくちゅあり"
   },
   {
@@ -523,6 +540,7 @@ const DATA = {
    "yt": "3jMYNA47bvs",
    "fw": "https://fwinc.lnk.to/H4PwAo",
    "id": "38333e25",
+   "cq": "アリプロの提供曲？",
    "r": "みわくげき"
   },
   {
@@ -543,6 +561,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/H4PwAo",
    "id": "42803152",
+   "cq": "ボーイソプラノの美しい声が儚い？",
    "r": "さじょうのろうかく"
   },
   {
@@ -563,6 +582,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/Yz6lS0",
    "id": "60fbe7a8",
+   "cq": "泣ける？",
    "r": "ほっぴんしーずん"
   },
   {
@@ -605,6 +625,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/dpZ3Hu",
    "id": "c005944a",
+   "cq": "前山田健一（ヒャダイン）の提供曲？",
    "r": "ごしょくのしゅーてぃんぐすたー"
   },
   {
@@ -646,6 +667,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/M59EwO",
    "id": "33171141",
+   "cq": "英智との想ひ出を綴ってる？",
    "r": "おもいでつづり"
   },
   {
@@ -666,6 +688,7 @@ const DATA = {
    "yt": "J5FNODMnwv0",
    "fw": "https://fwinc.lnk.to/M59EwO",
    "id": "54780272",
+   "cq": "剣捌きがカッコイイ？",
    "r": "ざんけついのやいば"
   },
   {
@@ -748,6 +771,7 @@ const DATA = {
    "yt": "_9mo_j8jA8s",
    "fw": "https://fwinc.lnk.to/2qCLTF",
    "id": "2a4e2cf6",
+   "cq": "２倍に飛べるジャンプが可愛い？",
    "r": "とぅいんくるすたーびーと"
   },
   {
@@ -790,6 +814,7 @@ const DATA = {
    "yt": "h5_n2Ea63Vc",
    "fw": "https://fwinc.lnk.to/60eaTc",
    "id": "aa25d7a2",
+   "cq": "親の声より聞いた？",
    "r": "だーくねすふぉー"
   },
   {
@@ -808,6 +833,7 @@ const DATA = {
    "yt": "JRU-DOyObwk",
    "fw": "https://fwinc.lnk.to/EYgCEL",
    "id": "6341e7ea",
+   "cq": "マイクスタンドを使う？",
    "r": "ぶるーみんぐわーるど"
   },
   {
@@ -847,6 +873,7 @@ const DATA = {
    "yt": "IR7JEJUcM4w",
    "fw": "https://fwinc.lnk.to/yvz1Gv",
    "id": "af06fe28",
+   "cq": "アプリのイベントBGMと同じメロディ？",
    "r": "ぶれいくするー"
   },
   {
@@ -887,6 +914,7 @@ const DATA = {
    "yt": "ZBDQN6TTh1Q",
    "fw": "https://fwinc.lnk.to/74cYUX",
    "id": "7ebf2524",
+   "cq": "掛け声が可愛い？",
    "r": "いーすたーかにばる"
   },
   {
@@ -907,6 +935,7 @@ const DATA = {
    "yt": "CzZ62I6-HDA",
    "fw": "https://fwinc.lnk.to/74cYUX",
    "id": "91d09486",
+   "cq": "「迷い星＊揺れる光、プレアデスの夜」がテーマの楽曲？",
    "r": "ぎゃらくしーでぃすてぃにー"
   },
   {
@@ -927,6 +956,7 @@ const DATA = {
    "yt": "NusQ1bXunQo",
    "fw": "https://fwinc.lnk.to/Rs353t",
    "id": "cd4ff316",
+   "cq": "スタライ2ndでしか披露されていない？",
    "r": "けんげきのまい"
   },
   {
@@ -1077,6 +1107,7 @@ const DATA = {
    "yt": "045j86hondk",
    "fw": "https://fwinc.lnk.to/JlCgmv",
    "id": "7bd8de99",
+   "cq": "UNDEADモンスターがガヤをしている？",
    "r": "とりっくうぃずとりーと"
   },
   {
@@ -1095,6 +1126,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/JlCgmv",
    "id": "f599567f",
+   "cq": "fineと合同イベントをテーマにした楽曲？",
    "r": "わんだーわんだーといらんど"
   },
   {
@@ -1114,6 +1146,7 @@ const DATA = {
    "yt": "JHslLn0U1Pc",
    "fw": "https://fwinc.lnk.to/B6BqE4",
    "id": "e83983b4",
+   "cq": "礼賛？",
    "r": "らいさんか"
   },
   {
@@ -1196,6 +1229,7 @@ const DATA = {
    "yt": "ZEmCRamTTVk",
    "fw": "https://fwinc.lnk.to/0oxhWv",
    "id": "2aa12fed",
+   "cq": "スタライだと間奏が可愛い？",
    "r": "あーてぃくるおぶふぇいす"
   },
   {
@@ -1218,6 +1252,7 @@ const DATA = {
    "yt": "GywsA6UU__Y",
    "fw": "https://fwinc.lnk.to/0oxhWv",
    "id": "5117a002",
+   "cq": "怪盗に扮したナイツが登場する？",
    "r": "ないつざふぁんとむしーふ"
   },
   {
@@ -1242,6 +1277,7 @@ const DATA = {
    "yt": "zwjmq5YXXRM",
    "fw": "https://fwinc.lnk.to/0oxhWv",
    "id": "7c53d410",
+   "cq": "ユニット名は英智のネーミング？",
    "r": "くらっしゅおぶじゃっじめんと"
   },
   {
@@ -1349,6 +1385,7 @@ const DATA = {
    "yt": "AjPZJERYP0c",
    "fw": "https://fwinc.lnk.to/QCOFs8",
    "id": "0d663c3b",
+   "cq": "サビの振付がやばい？",
    "r": "りすきーびーなす"
   },
   {
@@ -1370,6 +1407,7 @@ const DATA = {
    "yt": "BOCiyNaqxxM",
    "fw": "https://fwinc.lnk.to/2BcW8F",
    "id": "784c4d2b",
+   "cq": "スタライでスモークがすごい？",
    "r": "きすおぶらいふ"
   },
   {
@@ -1391,6 +1429,7 @@ const DATA = {
    "yt": "CrVIEFM791Y",
    "fw": "https://fwinc.lnk.to/2BcW8F",
    "id": "51807d96",
+   "cq": "泣ける？",
    "r": "つばさもらとりあむ"
   },
   {
@@ -1412,6 +1451,7 @@ const DATA = {
    "yt": "Xb99pd4m5zQ",
    "fw": "https://fwinc.lnk.to/2BcW8F",
    "id": "3e9405e7",
+   "cq": "譜面が難しい？",
    "r": "ゆーあーすぺきゅれーしょん"
   },
   {
@@ -1428,6 +1468,7 @@ const DATA = {
    "inf": false,
    "yt": "T8CjsXshGtE",
    "id": "6a5f1a0d",
+   "cq": "虹の階段を上っていく？",
    "r": "れいんぼーすてあうぇい"
   },
   {
@@ -1444,6 +1485,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/WrZElX",
    "id": "d2d9dd93",
+   "cq": "エイプリルフールの楽曲？",
    "r": "せんちめんたるらいあーず"
   },
   {
@@ -1495,6 +1537,7 @@ const DATA = {
    "yt": "jhz4PRRG2Q8",
    "fw": "https://fwinc.lnk.to/mRb0Hz",
    "id": "aea89bad",
+   "cq": "間奏の振付がやばい？",
    "r": "ざじぇねしす"
   },
   {
@@ -1533,6 +1576,7 @@ const DATA = {
    "yt": "GDEafa64Gng",
    "fw": "https://fwinc.lnk.to/mRb0Hz",
    "id": "01b527f5",
+   "cq": "冒頭の振付がヤバい？",
    "r": "とらっぷふぉーゆー"
   },
   {
@@ -1681,6 +1725,7 @@ const DATA = {
    "yt": "E-tGdi8HDIY",
    "fw": "https://fwinc.lnk.to/8j5sTD",
    "id": "e0147978",
+   "cq": "メンバー紹介曲？",
    "r": "うぇるかむとぅざとりっくすたーないと"
   },
   {
@@ -1702,6 +1747,7 @@ const DATA = {
    "yt": "DGWLMyTNQZE",
    "fw": "https://fwinc.lnk.to/8j5sTD",
    "id": "83ca7d48",
+   "cq": "SS決勝をテーマにした楽曲？",
    "r": "いんふぃにっとすたー"
   },
   {
@@ -1723,6 +1769,7 @@ const DATA = {
    "yt": "PdH0BHKK0g8",
    "fw": "https://fwinc.lnk.to/8j5sTD",
    "id": "7dcb7c36",
+   "cq": "あんスタ!の看板曲？",
    "r": "おんりーゆあすたーず"
   },
   {
@@ -1809,6 +1856,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/vagGbO",
    "id": "4af5ef5c",
+   "cq": "歌詞にメンバーの名前が入っている？",
    "r": "とぅうぃんくいんとろだくしょん"
   },
   {
@@ -1828,6 +1876,7 @@ const DATA = {
    "yt": "-f4gvmbpTwk",
    "fw": "https://fwinc.lnk.to/vagGbO",
    "id": "058e104c",
+   "cq": "節分祭がテーマの楽曲？",
    "r": "ぷれいたっぐ"
   },
   {
@@ -1883,6 +1932,7 @@ const DATA = {
    "yt": "pLrfBepCDAE",
    "fw": "https://fwinc.lnk.to/S2UIAv",
    "id": "8c6da90d",
+   "cq": "MVがクリスマス付近に公開された？",
    "r": "ほーりーえんじぇるずきゃろる"
   },
   {
@@ -2085,6 +2135,7 @@ const DATA = {
    "yt": "P_u-kx8r5fc",
    "fw": "https://fwinc.lnk.to/n1pXBS",
    "id": "0afd7d4c",
+   "cq": "冒頭で斑に合わせて手をクラップしたくなる？",
    "r": "きみじるしびーあんぶしゃす"
   },
   {
@@ -2109,6 +2160,7 @@ const DATA = {
    "yt": "_imMdrtt29Y",
    "fw": "https://fwinc.lnk.to/n1pXBS",
    "id": "8eeed600",
+   "cq": "花吹雪＊皐月の藤紫のメンバーで歌う楽曲？",
    "r": "つじかぜにふかれて"
   },
   {
@@ -2167,6 +2219,7 @@ const DATA = {
    "yt": "riab1PINrDM",
    "fw": "https://fwinc.lnk.to/grptkp",
    "id": "b4144410",
+   "cq": "Special譜面が面白い？",
    "r": "えめらるどぷらねっと"
   },
   {
@@ -2187,6 +2240,7 @@ const DATA = {
    "yt": "EtSvzhD4XCA",
    "fw": "https://fwinc.lnk.to/grptkp",
    "id": "a3baa80f",
+   "cq": "MVでは箒に乗って空を飛ぶ？",
    "r": "あいうぃっちゆーあはっぴーはろうぃん"
   },
   {
@@ -2213,6 +2267,7 @@ const DATA = {
    "yt": "gilzPc_H_SU",
    "fw": "https://fwinc.lnk.to/grptkp",
    "id": "5fb0a5bd",
+   "cq": "作中世界では存在するか怪しい楽曲？",
    "r": "えきせんとりっくぱーてぃないと"
   },
   {
@@ -2285,6 +2340,7 @@ const DATA = {
    "yt": "gCJr9BEMV4w",
    "fw": "https://fwinc.lnk.to/WYmo3F",
    "id": "0f3e2ff3",
+   "cq": "スタステ2ndで多くの観客が膝から崩れ落ちたことで有名？",
    "r": "ばれんたいんいぶずないとめあ"
   },
   {
@@ -2373,6 +2429,7 @@ const DATA = {
    "yt": "Vqp-YeUTvE0",
    "fw": "https://fwinc.lnk.to/bJiACy",
    "id": "caa305d8",
+   "cq": "シドのメンバーが提供した楽曲？",
    "r": "うすべにいろのやくそく"
   },
   {
@@ -2552,6 +2609,7 @@ const DATA = {
    "yt": "rYjFjfV0XTU",
    "fw": "https://fwinc.lnk.to/g4GJPV",
    "id": "1e326287",
+   "cq": "Ra*bitsは本気を出すとウサギになっちゃう？",
    "r": "めるてぃきっちん"
   },
   {
@@ -2642,6 +2700,7 @@ const DATA = {
    "yt": "EebaqB7tse0",
    "fw": "https://fwinc.lnk.to/KT72SQ",
    "id": "d12084c3",
+   "cq": "ビックリマークの数がメンバーの数になっている？",
    "r": "あんりみてっどぱわー"
   },
   {
@@ -2753,6 +2812,7 @@ const DATA = {
    "yt": "Vi4W5PaBxGQ",
    "fw": "https://fwinc.lnk.to/6kOjPb",
    "id": "2c479f71",
+   "cq": "アニメのOP楽曲？",
    "r": "きせき"
   },
   {
@@ -2814,6 +2874,7 @@ const DATA = {
    "yt": "70fY0myPTCQ",
    "fw": "https://fwinc.lnk.to/aGz9y6",
    "id": "10f09713",
+   "cq": "ナオトインティライミが提供している？",
    "r": "ゆかいつうかいざっつおーるらいと"
   },
   {
@@ -2833,6 +2894,7 @@ const DATA = {
    "yt": "LT2Orn0rEnE",
    "fw": "https://fwinc.lnk.to/aGz9y6",
    "id": "55245126",
+   "cq": "「ピグマリオン」のみかの動きがヤバい？",
    "r": "がいせんか"
   },
   {
@@ -2855,6 +2917,7 @@ const DATA = {
    "yt": "_WgnJr86g8s",
    "fw": "https://fwinc.lnk.to/qzrXMc",
    "id": "0ce14beb",
+   "cq": "アニメ１３話のEDの入り方が神？",
    "r": "めておすくらんぶるりゅうせいたい"
   },
   {
@@ -2875,6 +2938,7 @@ const DATA = {
    "yt": "akWUdSerd8g",
    "fw": "https://fwinc.lnk.to/qzrXMc",
    "id": "325e1d5e",
+   "cq": "シンデレラがモチーフ？",
    "r": "まじっくふぉーゆあすいっち"
   },
   {
@@ -2894,6 +2958,7 @@ const DATA = {
    "yt": "oLIzhGxEAnQ",
    "fw": "https://fwinc.lnk.to/Ozsu6P",
    "id": "65192b83",
+   "cq": "フルサイズを知っているとアプリのゲームサイズで戸惑う？",
    "r": "みすちばすぱーてぃーたいむ"
   },
   {
@@ -2956,6 +3021,7 @@ const DATA = {
    "yt": "fEDUMyTtCZE",
    "fw": "https://www.fwinc.co.jp/EnsembleStars/lineup/anime_03/",
    "id": "03f4f62b",
+   "cq": "歌詞に「敬」「紅」「颯」が入っている？",
    "r": "げっかむそうくれないのまい"
   },
   {
@@ -2998,6 +3064,7 @@ const DATA = {
    "yt": "OiQ_7Ae062I",
    "fw": "https://fwinc.lnk.to/jWrg03",
    "id": "21a80bc9",
+   "cq": "MUSICで時間が無いけれどBP消費したいときにお世話になりがち？",
    "r": "いんもらるわーるど"
   },
   {
@@ -3062,6 +3129,7 @@ const DATA = {
    "yt": "h7_Huzn3lk8",
    "fw": "https://fwinc.lnk.to/Qeuy25",
    "id": "b4d6ad51",
+   "cq": "アニメのOP楽曲？",
    "r": "すたーずあんさんぶる"
   },
   {
@@ -3083,6 +3151,7 @@ const DATA = {
    "yt": "NixzrXh8xy0",
    "fw": "https://fwinc.lnk.to/VOGBGv",
    "id": "febf223b",
+   "cq": "日和の高音がすごい？",
    "r": "らくえんついほうふぇいすこんくえすと"
   },
   {
@@ -3121,6 +3190,7 @@ const DATA = {
    "yt": "bzuIiCEzELo",
    "fw": "https://fwinc.lnk.to/oJREiZ",
    "id": "d13b52d1",
+   "cq": "体操をする？",
    "r": "あんさんぶるたいそう"
   },
   {
@@ -3137,6 +3207,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/oJREiZ",
    "id": "e70d35eb",
+   "cq": "もっと聴かれるべき？",
    "r": "かがやきのなかで"
   },
   {
@@ -3158,6 +3229,7 @@ const DATA = {
    "yt": "RuRZGk6nN6s",
    "fw": "https://fwinc.lnk.to/ewArMc",
    "id": "7e9f7167",
+   "cq": "あんスタ！！最初のイベント曲？",
    "r": "びっぐばんりふれくしょん"
   },
   {
@@ -3199,6 +3271,7 @@ const DATA = {
    "yt": "Tp4xaG6IPrw",
    "fw": "https://fwinc.lnk.to/WtQi1w",
    "id": "8e415e93",
+   "cq": "タイトルがRa*bitsとかかって韻を踏んでいる？",
    "r": "らぶいっとらぶいっと"
   },
   {
@@ -3368,6 +3441,7 @@ const DATA = {
    "yt": "Sjon4P4_i2I",
    "fw": "https://fwinc.lnk.to/KVkeB4",
    "id": "1eb37066",
+   "cq": "メンバー紹介パートがある？",
    "r": "ぱらのいあすとりーと"
   },
   {
@@ -3439,6 +3513,7 @@ const DATA = {
    "yt": "0igFnT8mbEo",
    "fw": "https://fwinc.lnk.to/PVFxnZ",
    "id": "fc835f4c",
+   "cq": "英智がこのMVを繰り返し見ている？",
    "r": "すいーとすいーとほわいとそんぐ"
   },
   {
@@ -3461,6 +3536,7 @@ const DATA = {
    "yt": "5yXAi6lbvIs",
    "fw": "https://fwinc.lnk.to/chp5dH",
    "id": "ac0125e5",
+   "cq": "MVで怪獣が出てくる？",
    "r": "すいせいはれーしょん"
   },
   {
@@ -3522,6 +3598,7 @@ const DATA = {
    "yt": "TkU3tEhV6Ys",
    "fw": "https://fwinc.lnk.to/9vHyjZ",
    "id": "5a69bf19",
+   "cq": "剣を持って踊る？",
    "r": "りとるろまんす"
   },
   {
@@ -3542,6 +3619,7 @@ const DATA = {
    "yt": "Evw3xsIEjCo",
    "fw": "https://fwinc.lnk.to/cFNCiq",
    "id": "8ab8b28e",
+   "cq": "泣ける？",
    "r": "おもいのかけら"
   },
   {
@@ -3584,6 +3662,7 @@ const DATA = {
    "yt": "G4U9YspbuG0",
    "fw": "https://fwinc.lnk.to/nVyUJL",
    "id": "f547301f",
+   "cq": "名前をコーレスする？",
    "r": "ねヴぁーえんでぃんぐすてーじ"
   },
   {
@@ -3609,6 +3688,7 @@ const DATA = {
    "yt": "rah_1V44P-M",
    "fw": "https://fwinc.lnk.to/89R5rM",
    "id": "1c5cf0fe",
+   "cq": "MVでドローンが飛ぶ？",
    "r": "まじぇすてぃっくまじっく"
   },
   {
@@ -3623,6 +3703,7 @@ const DATA = {
    "yt": "IRuzoIpPUo0",
    "fw": "https://fwinc.lnk.to/3DXe9z",
    "id": "097bc0f5",
+   "cq": "ユニット毎のアレンジが存在する？",
    "r": "ふゅーじょにっくすたーず"
   },
   {
@@ -3649,6 +3730,7 @@ const DATA = {
    "yt": "ym-y7CR1gOg",
    "fw": "https://fwinc.lnk.to/3DXe9z",
    "id": "85da9439",
+   "cq": "ロボットで戦う？",
    "r": "えんどれすヴぃーで"
   },
   {
@@ -3691,6 +3773,7 @@ const DATA = {
    "yt": "dpHW-0F72AA",
    "fw": "https://fwinc.lnk.to/SzKfVJ",
    "id": "b6f25fc9",
+   "cq": "この曲の収録で楽器が燃えた？",
    "r": "うさぎのもりのおんがくかい"
   },
   {
@@ -3758,6 +3841,7 @@ const DATA = {
    "yt": "fcIWFMFJIjk",
    "fw": "https://fwinc.lnk.to/c8sKtv",
    "id": "08adc75d",
+   "cq": "ベレー帽が可愛い？",
    "r": "ぽけっとにうちゅう"
   },
   {
@@ -3780,6 +3864,7 @@ const DATA = {
    "yt": "kmBXpUjMR1A",
    "fw": "https://fwinc.lnk.to/KJkMo6",
    "id": "cce84f81",
+   "cq": "あんスタチャンネル（notハピエレチャンネル）で初めて1000万再生を超えたMV？",
    "r": "みすてぃっくふれぐらんす"
   },
   {
@@ -3802,6 +3887,7 @@ const DATA = {
    "yt": "MHNjuRCRxK8",
    "fw": "https://fwinc.lnk.to/KJkMo6",
    "id": "ba299b51",
+   "cq": "冒頭の司の英語が印象的？",
    "r": "きゃっするおぶまいはーと"
   },
   {
@@ -3826,6 +3912,7 @@ const DATA = {
    "yt": "mg7pQL0SOEg",
    "fw": "https://fwinc.lnk.to/SK0tgS",
    "id": "5b2c2f98",
+   "cq": "槍を持って踊る？",
    "r": "あーてぃすてぃっくぱるちざん"
   },
   {
@@ -3904,6 +3991,7 @@ const DATA = {
    "yt": "fwY6A_MmNlQ",
    "fw": "https://fwinc.lnk.to/Cj1NJp",
    "id": "393ca730",
+   "cq": "MVの気球が印象的？",
    "r": "くろっしんぐはーと"
   },
   {
@@ -3929,6 +4017,7 @@ const DATA = {
    "yt": "nE4lFyA1h1o",
    "fw": "https://fwinc.lnk.to/VTOAhQ",
    "id": "bc0ea282",
+   "cq": "草野華余子の提供曲？",
    "r": "ぱーふぇくとりーいんぱーふぇくと"
   },
   {
@@ -3950,6 +4039,7 @@ const DATA = {
    "yt": "slqYcVx-b0I",
    "fw": "https://fwinc.lnk.to/KJkMo6",
    "id": "4207f6cd",
+   "cq": "ジュンのソロダンスがかっこいい？",
    "r": "えくしーど"
   },
   {
@@ -3970,6 +4060,7 @@ const DATA = {
    "yt": "oix9P668RgU",
    "fw": "https://fwinc.lnk.to/HZjUs5",
    "id": "5fb62988",
+   "cq": "MVで敬人が眼鏡を外している？",
    "r": "げっこうきたん"
   },
   {
@@ -3990,6 +4081,7 @@ const DATA = {
    "yt": "HPy9c-Jsoug",
    "fw": "https://fwinc.lnk.to/HZjUs5",
    "id": "e83a3979",
+   "cq": "「鵲」の読みをこの楽曲で覚えた？",
    "r": "よぞらさりとてかささぎは"
   },
   {
@@ -4060,6 +4152,7 @@ const DATA = {
    "yt": "pll-zpgqmns",
    "fw": "https://fwinc.lnk.to/sDGhR6",
    "id": "d8b05035",
+   "cq": "10人で歌う？",
    "r": "せいしゅんえまーじぇんしー"
   },
   {
@@ -4084,6 +4177,7 @@ const DATA = {
    "yt": "rghD8RwfhGk",
    "fw": "https://fwinc.lnk.to/ijRncS",
    "id": "1175eeb6",
+   "cq": "乾杯に使うのはレモンスカッシュ？",
    "r": "れもんすかっしゅちあーず"
   },
   {
@@ -4106,6 +4200,7 @@ const DATA = {
    "yt": "WR3I0YhUsLU",
    "fw": "https://nex-tone.link/sWETPDT0wV",
    "id": "04b23bd9",
+   "cq": "忍者をテーマにした楽曲？",
    "r": "ねっけつりゅうせいにんぽうちょう"
   },
   {
@@ -4128,6 +4223,7 @@ const DATA = {
    "yt": "2Wzc_xVC6Gw",
    "fw": "https://nex-tone.link/sWETPDT0wV",
    "id": "f50b4b42",
+   "cq": "心臓の鼓動がテーマ？",
    "r": "はーとひーとびーと"
   },
   {
@@ -4154,6 +4250,7 @@ const DATA = {
    "yt": "SbbFk-rd1ic",
    "fw": "https://fwinc.lnk.to/XvY1U7",
    "id": "0cf7c2f4",
+   "cq": "朔間兄弟が歌っている？",
    "r": "のわーるねーじゅ"
   },
   {
@@ -4175,6 +4272,7 @@ const DATA = {
    "yt": "ZhnrSUznud0",
    "fw": "https://fwinc.lnk.to/bvUUXC",
    "id": "dc3fe4a4",
+   "cq": "SS決勝をテーマにした楽曲？",
    "r": "でぃーぷえくりぷす"
   },
   {
@@ -4196,6 +4294,7 @@ const DATA = {
    "yt": "tWQwrmupwxo",
    "fw": "https://fwinc.lnk.to/bvUUXC",
    "id": "85d8dbb5",
+   "cq": "SS決勝をテーマにした楽曲？",
    "r": "ふぇざーずおぶあーく"
   },
   {
@@ -4390,6 +4489,7 @@ const DATA = {
    "inf": false,
    "yt": "qfrKTzTg9y8",
    "id": "c914f150",
+   "cq": "映画のEDテーマ曲？",
    "r": "らいふいずそーどらまてぃっく"
   },
   {
@@ -4409,6 +4509,7 @@ const DATA = {
    "yt": "JYScoqpeVDI",
    "fw": "https://fwinc.lnk.to/uGqQs7",
    "id": "2bf5c7de",
+   "cq": "最後のロングトーンが美しい？",
    "r": "あこんとぅ"
   },
   {
@@ -4428,6 +4529,7 @@ const DATA = {
    "yt": "O0E4POxKN_s",
    "fw": "https://fwinc.lnk.to/uGqQs7",
    "id": "c1ebfde3",
+   "cq": "力強い歌声が印象的？",
    "r": "うるわしのないちんげーる"
   },
   {
@@ -4493,6 +4595,7 @@ const DATA = {
    "yt": "0xisMnl91VM",
    "fw": "https://fwinc.lnk.to/KkcsV3",
    "id": "0c57b230",
+   "cq": "MVでタマゴを大砲として扱う？",
    "r": "ぱらだいむりばーし"
   },
   {
@@ -4507,6 +4610,7 @@ const DATA = {
    "yt": "yXNrOslbpIM",
    "fw": "https://nex-tone.link/zdc4cg52m2",
    "id": "88be3791",
+   "cq": "MVで衣装替えがある？",
    "r": "さぷらいじんぐさんくす"
   },
   {
@@ -4549,6 +4653,7 @@ const DATA = {
    "yt": "kdkD98uA4es",
    "fw": "https://fwinc.lnk.to/1CUBrc",
    "id": "0f68a6d7",
+   "cq": "白い衣装が印象的？",
    "r": "さすていんめもりーず"
   },
   {
@@ -4569,6 +4674,7 @@ const DATA = {
    "yt": "23zozrVw7TQ",
    "fw": "https://fwinc.lnk.to/y6oUen",
    "id": "1e35c39e",
+   "cq": "三光鳥がテーマ？",
    "r": "なつどりのうたさまーばーど"
   },
   {
@@ -4637,6 +4743,7 @@ const DATA = {
    "yt": "KPD2savV7_s",
    "fw": "https://fwinc.lnk.to/KkcsV3",
    "id": "60a23589",
+   "cq": "MVで踊らない？",
    "r": "ふぃすとおぶそうる"
   },
   {
@@ -4770,6 +4877,7 @@ const DATA = {
    "yt": "3IITB6-X1UQ",
    "fw": "https://fwinc.lnk.to/qsFsH4",
    "id": "562f5af7",
+   "cq": "MVは歌唱していないキャラも出てくる？",
    "r": "はろーにゅーいやー"
   },
   {
@@ -4791,6 +4899,7 @@ const DATA = {
    "yt": "DpvdJhjTwmQ",
    "fw": "https://fwinc.lnk.to/MP9IK3",
    "id": "bded79e4",
+   "cq": "MVで持っている和傘は22万円？",
    "r": "はれのひしゅがーうぇーぶ"
   },
   {
@@ -4813,6 +4922,7 @@ const DATA = {
    "yt": "20Jg0tt1pL8",
    "fw": "https://fwinc.lnk.to/3ICtnf",
    "id": "a34bdbb2",
+   "cq": "MVで鉄虎以外の４人が捕らわれる？",
    "r": "からーずあらいず"
   },
   {
@@ -4915,6 +5025,7 @@ const DATA = {
    "yt": "QFjIS8yokEI",
    "fw": "https://fwinc.lnk.to/NGaJqH",
    "id": "1d0083e8",
+   "cq": "これをこなせば筋肉がつく？",
    "r": "あんさんぶるとれーにんぐ"
   },
   {
@@ -4964,6 +5075,7 @@ const DATA = {
    "yt": "LX4my-9uCiM",
    "fw": "https://fwinc.lnk.to/zbbP0Z",
    "id": "50c5d929",
+   "cq": "新世界の夜明けを歌う？",
    "r": "どーにんぐえんじぇるす"
   },
   {
@@ -4978,6 +5090,7 @@ const DATA = {
    "yt": "xJd6aFNqE5k",
    "fw": "https://fwinc.lnk.to/NGaJqH",
    "id": "6ecf16a4",
+   "cq": "SPPで特別なファンサが見れる？",
    "r": "わんうぃずわん"
   },
   {
@@ -5021,6 +5134,7 @@ const DATA = {
    "yt": "T0BWw6_2Hcc",
    "fw": "https://nex-tone.link/a3jg8b89wi",
    "id": "072dbac9",
+   "cq": "MVで燐音が車を運転する？",
    "r": "くれいじーあんせむ"
   },
   {
@@ -5042,6 +5156,7 @@ const DATA = {
    "yt": "nK7VPUFgpr8",
    "fw": "https://fwinc.lnk.to/trip-rabits",
    "id": "0895effe",
+   "cq": "MVに出てくるぬいぐるみが可愛い？",
    "r": "ぱられるめいず"
   },
   {
@@ -5064,6 +5179,7 @@ const DATA = {
    "yt": "nwJ7qtWlNgM",
    "fw": "https://fwinc.lnk.to/trip-ryuseitai",
    "id": "32131927",
+   "cq": "MVに南国トロっぴ～ずが出てくる？",
    "r": "りらっくすぱらだいす"
   },
   {
@@ -5085,6 +5201,7 @@ const DATA = {
    "yt": "g4yPBJUYppE",
    "fw": "https://nex-tone.link/a3jg8b89wi",
    "id": "e5debec4",
+   "cq": "ORANGE RANGEのメンバーの提供曲？",
    "r": "なななさまーないとびーと"
   },
   {
@@ -5105,6 +5222,7 @@ const DATA = {
    "yt": "H-IQa6pv668",
    "fw": "https://fwinc.lnk.to/trip-doubleface",
    "id": "f24a8a7b",
+   "cq": "MVでこはくが斑を蹴る？",
    "r": "ばいばいばでぃ"
   },
   {
@@ -5126,6 +5244,7 @@ const DATA = {
    "yt": "HkEhioVU9Aw",
    "fw": "https://fwinc.lnk.to/trip-fine",
    "id": "e202214a",
+   "cq": "MVで578匹の魚と1匹のクラゲが出てくる？",
    "r": "どりーみんぐおーしゃん"
   },
   {
@@ -5147,6 +5266,7 @@ const DATA = {
    "yt": "YbQS1gKqxek",
    "fw": "https://fwinc.lnk.to/trip-rabits",
    "id": "a3af9182",
+   "cq": "aio（大塚愛）の提供曲？",
    "r": "ひかりすぺくとる"
   },
   {
@@ -5168,6 +5288,7 @@ const DATA = {
    "yt": "7wlWNStt_Hk",
    "fw": "https://fwinc.lnk.to/trip-fine",
    "id": "51f45683",
+   "cq": "神前 暁の提供曲？",
    "r": "えんじぇりっくぐれいす"
   },
   {
@@ -5256,6 +5377,7 @@ const DATA = {
    "yt": "32A_g_l6mxM",
    "fw": "https://fwinc.lnk.to/trip-doubleface",
    "id": "691d30f6",
+   "cq": "MUCCのメンバーの提供曲？",
    "r": "ねびゅら"
   },
   {
@@ -5446,6 +5568,7 @@ const DATA = {
    "yt": "_osG9GauBqg",
    "fw": "https://fwinc.lnk.to/trip-valkyrie",
    "id": "b8cb04a9",
+   "cq": "志方あきこの提供曲？",
    "r": "しゅくふくのらいぶらりー"
   },
   {
@@ -5518,6 +5641,7 @@ const DATA = {
    "yt": "NkwWYoDMDJU",
    "fw": "https://fwinc.lnk.to/trip-2wink",
    "id": "0f2597ca",
+   "cq": "ナユタン星人の提供曲？",
    "r": "とぅうぃんくるくうちゅうせん"
   },
   {
@@ -5592,6 +5716,7 @@ const DATA = {
    "yt": "xgX8He5yOuQ",
    "fw": "https://fwinc.lnk.to/trip-alkaloid",
    "id": "1838cb31",
+   "cq": "凛として時雨のメンバーの提供曲？",
    "r": "ぶらっくあうとしーそー"
   },
   {
@@ -5702,6 +5827,7 @@ const DATA = {
    "yt": "Lza51wD4Fms",
    "fw": "https://fwinc.lnk.to/trip-undead",
    "id": "f69b4e71",
+   "cq": "シドのメンバーが提供した楽曲？",
    "r": "つみのそこ"
   },
   {
@@ -5723,6 +5849,7 @@ const DATA = {
    "yt": "GjNjMP5xqVM",
    "fw": "https://fwinc.lnk.to/trip-undead",
    "id": "e3147213",
+   "cq": "Melody in the Darkを超える楽曲として制作された？",
    "r": "れざれくしょんおぶそうる"
   },
   {
@@ -5811,6 +5938,7 @@ const DATA = {
    "yt": "GcyhRIXHWZU",
    "fw": "https://fwinc.lnk.to/trip-akatsuki",
    "id": "882ad273",
+   "cq": "和楽器バンドのメンバーの提供曲？",
    "r": "いと"
   },
   {
@@ -5925,6 +6053,7 @@ const DATA = {
    "yt": "5Mue1Vx1ns4",
    "fw": "https://fwinc.lnk.to/trip-trickstar",
    "id": "cc43d05b",
+   "cq": "HoneyWorksの提供曲？",
    "r": "しあわせのうた"
   },
   {
@@ -6036,6 +6165,7 @@ const DATA = {
    "yt": "LtvUxVxEqPU",
    "fw": "https://fwinc.lnk.to/trip-ryuseitai",
    "id": "cbcbf36c",
+   "cq": "影山 ヒロノブの提供曲？",
    "r": "にゅーでいぶれいく"
   },
   {
@@ -6163,6 +6293,7 @@ const DATA = {
    "yt": "1eGGUIREUqo",
    "fw": "https://fwinc.lnk.to/trip-switch",
    "id": "e24aee28",
+   "cq": "八木沼 悟志の提供曲？",
    "r": "せぶんでいずぷりずまじっく"
   },
   {
@@ -6255,6 +6386,7 @@ const DATA = {
    "yt": "Is7ehYtWpPo",
    "fw": "https://fwinc.lnk.to/trip-eden",
    "id": "343a0054",
+   "cq": "Reolの提供曲？",
    "r": "きーぷあうと"
   },
   {
@@ -6366,6 +6498,7 @@ const DATA = {
    "yt": "S3w-1X2CiEc",
    "fw": "https://fwinc.lnk.to/trip-knights",
    "id": "c37abe8d",
+   "cq": "HIKARIの提供曲？",
    "r": "わんだふるはぴねす"
   },
   {
@@ -6387,6 +6520,7 @@ const DATA = {
    "yt": "YepMasobuiQ",
    "fw": "https://fwinc.lnk.to/trip-knights",
    "id": "b954952b",
+   "cq": "追憶時代の曲？",
    "r": "うぃるびーないつ"
   },
   {
@@ -6409,6 +6543,7 @@ const DATA = {
    "yt": "_fqUnfOuUik",
    "fw": "https://fwinc.lnk.to/trip-knights",
    "id": "bcdf7c86",
+   "cq": "スタフォニでめっちゃ泣ける？",
    "r": "るみなすくらうん"
   },
   {
@@ -6517,6 +6652,7 @@ const DATA = {
    "inf": false,
    "yt": "AJXEvFuFrfo",
    "id": "6980fe4b",
+   "cq": "六叉路で運命的な出会いをする？",
    "r": "りょうかたおもいのこうさてんできみにまたあいたくて"
   },
   {
@@ -6591,6 +6727,7 @@ const DATA = {
    "yt": "07ddUoobrXo",
    "fw": "https://fwinc.lnk.to/saKylM",
    "id": "459bc7b5",
+   "cq": "アイドルランクによって演出が変わる？",
    "r": "りみっとぶれいくどりーまーず"
   },
   {
@@ -6657,6 +6794,7 @@ const DATA = {
    "yt": "e1h4cPH_wOI",
    "fw": "https://fwinc.lnk.to/FjtePu",
    "id": "05e70aa3",
+   "cq": "MVでは2番が採用されている？",
    "r": "とうぃんうぇでぃんぐぼうず"
   },
   {
@@ -6816,6 +6954,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/HfcDqg",
    "id": "17c4d358",
+   "cq": "マヨイがうるさい？",
    "r": "おんみつにんじゅつおんど"
   },
   {
@@ -6903,6 +7042,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/I4pOdS",
    "id": "3f5bd9a4",
+   "cq": "モデル組が歌っている？",
    "r": "おうん"
   },
   {
@@ -6924,6 +7064,7 @@ const DATA = {
    "yt": "__ZQplNBY1A",
    "fw": "https://fwinc.lnk.to/IvIW85",
    "id": "5375aec4",
+   "cq": "MVの英智は髪が長い？",
    "r": "ふぇありーているらいぶらりー"
   },
   {
@@ -6942,6 +7083,7 @@ const DATA = {
    "yt": "z4vxxHOwx88",
    "fw": "https://fwinc.lnk.to/AbY2g3",
    "id": "af986ba5",
+   "cq": "MVで狼の着ぐるみが登場する？",
    "r": "はろうぃんらんでぶー"
   },
   {
@@ -6966,6 +7108,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/8g0okQ",
    "id": "af731e5c",
+   "cq": "曲調が昭和？",
    "r": "びーなすいんまいあいずはなさないこんや"
   },
   {
@@ -7053,6 +7196,7 @@ const DATA = {
    ],
    "fw": "https://fwinc.lnk.to/5PNEyi",
    "id": "d10d08a5",
+   "cq": "ぶっちゃけ歌なのか怪しい？",
    "r": "かぜはやせんぱいのざんげしつまよえるいーえすあいどるばん"
   },
   {
@@ -7138,6 +7282,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/gEfG2u",
    "id": "fd881282",
+   "cq": "御曹司が歌っている？",
    "r": "だんしんせれぶりてぃぱーてぃー"
   },
   {
@@ -7157,6 +7302,7 @@ const DATA = {
    "yt": "SREBxKqPe9w",
    "fw": "https://fwinc.lnk.to/gl38zP",
    "id": "446a7bac",
+   "cq": "楽曲の長さがフルで6分以上ある？",
    "r": "ほしのめいどうひびきしときに"
   },
   {
@@ -7205,6 +7351,7 @@ const DATA = {
    "inf": false,
    "fw": "https://fwinc.lnk.to/20i1sB",
    "id": "ed09f5b8",
+   "cq": "ラップバトル？",
    "r": "いえすじゅーくぼっくす"
   },
   {
@@ -7360,6 +7507,7 @@ const DATA = {
    "yt": "or6y0pd0iJY",
    "fw": "https://fwinc.lnk.to/lUQxrU",
    "id": "6b12d542",
+   "cq": "つむぎの髪の毛が短い？",
    "r": "ういっしゅあぽんあみゅーじっく"
   },
   {
@@ -7407,6 +7555,7 @@ const DATA = {
    ],
    "fw": "https://fwinc.lnk.to/DAHOuR",
    "id": "05868327",
+   "cq": "尊い？",
    "r": "きょうもおしがおしでとうとい"
   },
   {
@@ -7474,6 +7623,7 @@ const DATA = {
    "yt": "5Gkj5aoZYrc",
    "fw": "https://fwinc.lnk.to/3egZXL",
    "id": "38de796a",
+   "cq": "MVで茨が舌を出す？",
    "r": "えんかんのりふらくしょん"
   },
   {
@@ -7572,6 +7722,7 @@ const DATA = {
    "yt": "InzSJ6v7Nrw",
    "fw": "https://bio.to/Ulcnlx",
    "id": "ebd63ebf",
+   "cq": "今のあんスタ！！といえばこの曲？",
    "r": "ぶらいてすとすたーず"
   },
   {
@@ -7593,6 +7744,7 @@ const DATA = {
    "yt": "Q7yIxugo958",
    "fw": "https://bio.to/Wf0eED",
    "id": "32f796b1",
+   "cq": "お祝いがテーマ？",
    "r": "せれぶれいと"
   },
   {
@@ -7642,6 +7794,7 @@ const DATA = {
    "yt": "W-Co4lubUkE",
    "fw": "https://bio.to/fliqfa",
    "id": "b92bb9f6",
+   "cq": "旅がテーマ？",
    "r": "すうぃっちんぐじゃーにー"
   },
   {
@@ -7689,6 +7842,7 @@ const DATA = {
    "yt": "7MAl15om-jQ",
    "fw": "https://bio.to/68Bvws",
    "id": "e3e2e80a",
+   "cq": "ブライダルがテーマ？",
    "r": "はにーとらっぷまりあーじゅ"
   },
   {
@@ -7708,6 +7862,7 @@ const DATA = {
    "yt": "hdRLMeJiBDk",
    "fw": "https://bio.to/UwwCxx",
    "id": "9af468a5",
+   "cq": "中華風の衣装が可愛い？",
    "r": "らいらいとぅういんくいりゅーじょん"
   },
   {
@@ -7759,6 +7914,7 @@ const DATA = {
    "yt": "qLUCoPtJBWc",
    "fw": "https://bio.to/0h7Z7u",
    "id": "99b3a42d",
+   "cq": "謎解きイベントと連動した歌詞？",
    "r": "わんだーらすとせいりんぐ"
   },
   {
@@ -7871,6 +8027,7 @@ const DATA = {
    "yt": "UWX4I4RJtco",
    "fw": "https://bio.to/PzuHrQ",
    "id": "b91a51d1",
+   "cq": "ラジオがテーマ？",
    "r": "らららすてーしょん"
   },
   {
@@ -7937,6 +8094,7 @@ const DATA = {
    "yt": "cgxuPnaiuKU",
    "fw": "https://www.sonymusic.co.jp/artist/SpecialforPrincess/",
    "id": "e74c10a6",
+   "cq": "メランコリー＝憂鬱を吹き飛ばして駆け抜ける？",
    "r": "めらんこりーをかけぬけろ"
   },
   {
@@ -7977,6 +8135,7 @@ const DATA = {
    "yt": "n24AxtUvg4E",
    "fw": "https://bio.to/DpvXxc",
    "id": "3890b69d",
+   "cq": "颯馬が髪を下ろしている？",
    "r": "らうですとばぐす"
   },
   {
@@ -8104,6 +8263,7 @@ const DATA = {
    "yt": "AzHc2HVvJDk",
    "fw": "https://bio.to/9QTSoF",
    "id": "1a27b957",
+   "cq": "大いなる愛の前に全てが巡り来る？",
    "r": "おおいなるあいのまえにすべてはめぐりくる"
   },
   {
@@ -8195,6 +8355,7 @@ const DATA = {
    "yt": "pfL0X-emPfs",
    "fw": "https://bio.to/jf8HsB",
    "id": "8a59b192",
+   "cq": "クマたちが助けに駆けつける？",
    "r": "くまくまれすきゅー"
   },
   {
@@ -8216,6 +8377,8 @@ const DATA = {
    "yt": "O8EEpgMhvnw",
    "fw": "https://bio.to/OyHsPM",
    "id": "685ac7b9",
+   "cq": "タイトルをスラスラと言える？",
+   "cqinv": true,
    "r": "えんてんえんようせんぺんばんか"
   },
   {
@@ -8311,6 +8474,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/wgmweX",
    "id": "76b542d6",
+   "cq": "体感3曲分？",
    "r": "ざばいぶるおぶじえでん"
   },
   {
@@ -8349,6 +8513,7 @@ const DATA = {
    "yt": "ISuu54xHbkI",
    "fw": "https://bio.to/7Gjssc",
    "id": "33841bda",
+   "cq": "MVのペンラ制御がすごい？",
    "r": "こうふくろん"
   },
   {
@@ -8427,6 +8592,7 @@ const DATA = {
    "yt": "AB0jePjdmjI",
    "fw": "https://bio.to/BEBBs9",
    "id": "377cca99",
+   "cq": "アプリMVでは楽器を演奏する？",
    "r": "むじかゔぃーた"
   },
   {
@@ -8504,6 +8670,7 @@ const DATA = {
    "yt": "yjB-zuXm4os",
    "fw": "https://bio.to/OvEkvZ",
    "id": "31203c0f",
+   "cq": "泣ける？",
    "r": "らいとおんじおーびっと"
   },
   {
@@ -8545,6 +8712,7 @@ const DATA = {
    "yt": "C1GYVPsKa94",
    "fw": "https://bio.to/rMeXBD",
    "id": "d32f69ed",
+   "cq": "MVの後半で仮面を着ける？",
    "r": "しーくれっとますかれーど"
   },
   {
@@ -8723,6 +8891,7 @@ const DATA = {
    "yt": "iuG-c9JMIyM",
    "fw": "https://bio.to/cvhc0f",
    "id": "00038322",
+   "cq": "組み合わせによって掛け合いが変わる？",
    "r": "こーるゆあねーむ"
   },
   {
@@ -8749,6 +8918,7 @@ const DATA = {
    "yt": "0rFErpcTRv4",
    "fw": "https://bio.to/u47VuQ",
    "id": "645503ad",
+   "cq": "ラップを取り入れたストリートサウンド？",
    "r": "しびるうぉー"
   },
   {
@@ -8789,6 +8959,7 @@ const DATA = {
    "yt": "uCk8YQLWzZ0",
    "fw": "https://bio.to/wmEpqO",
    "id": "3b569a06",
+   "cq": "MVで踏まれる？",
    "r": "れっどがーでん"
   },
   {
@@ -8871,6 +9042,7 @@ const DATA = {
    "yt": "9vrZDGQDg6Y",
    "fw": "https://bio.to/POBcZM",
    "id": "24a646c3",
+   "cq": "ひまわりを投げる？",
    "r": "えんぶれいす"
   },
   {
@@ -8913,6 +9085,7 @@ const DATA = {
    "inf": false,
    "yt": "DvbhRbc7xkk",
    "id": "426434db",
+   "cq": "プリティカルパレードが可愛く行進する？",
    "r": "ざぷりてぃかるぱれーど"
   },
   {
@@ -8949,6 +9122,7 @@ const DATA = {
    "yt": "nnFB3p1dw88",
    "fw": "https://bio.to/JLcbSv",
    "id": "271125bb",
+   "cq": "最前列にいたら水でびしゃびしゃになる？",
    "r": "すぷらっしんぐわーるぷーる"
   },
   {
@@ -8989,6 +9163,7 @@ const DATA = {
    "inf": false,
    "yt": "FD0dkuLEzcU",
    "id": "7f6ae373",
+   "cq": "サーカスで出会った２人がセンターの曲？",
    "r": "すとれんじゃーずさん"
   },
   {
@@ -9028,6 +9203,7 @@ const DATA = {
    "yt": "i1IeH3mpxP0",
    "fw": "https://bio.to/9nGovB",
    "id": "c23a4211",
+   "cq": "画面が白黒になる？",
    "r": "ぶれいくざのーむ"
   },
   {
@@ -9069,6 +9245,7 @@ const DATA = {
    "inf": false,
    "yt": "ZwFEtvdpo0U",
    "id": "388fe2ce",
+   "cq": "月スタ公開時に音が出なかった？",
    "r": "えゔぉりゅーしょん"
   },
   {
@@ -9146,6 +9323,7 @@ const DATA = {
    "inf": false,
    "yt": "O51MHo_ih0o",
    "id": "fca9de8c",
+   "cq": "リーダー同士の仲が悪い？",
    "r": "きょうかいのえんもく"
   },
   {
@@ -9184,6 +9362,7 @@ const DATA = {
    "yt": "oXZvmsHx8gE",
    "fw": "https://www.sonymusic.co.jp/artist/SpecialforPrincess/",
    "id": "1d0386b4",
+   "cq": "バグのぬいぐるみがかわいい？",
    "r": "ないとめあしんどろーむ"
   },
   {
@@ -9348,6 +9527,7 @@ const DATA = {
    "yt": "I9WCAAFWB3A",
    "fw": "https://bio.to/T6cFem",
    "id": "8bb93acd",
+   "cq": "Vtuberの楽曲？",
    "r": "ぺるそなあびす"
   },
   {
@@ -9372,6 +9552,7 @@ const DATA = {
    "yt": "baO4j9d4Iu8",
    "fw": "https://nex-tone.link/zdc4cg52m2",
    "id": "c5a5e185",
+   "cq": "悪いのはハッピーエレメンツ？",
    "r": "ぶくぶにゅーすたーず"
   },
   {
@@ -9393,6 +9574,7 @@ const DATA = {
    "yt": "5uUbb7qZhMU",
    "fw": "https://fwinc.lnk.to/KJkMo6",
    "id": "49f2c41a",
+   "cq": "ジュンの脚力がやばい？",
    "r": "さいけーずばたふらい"
   },
   {
@@ -9411,6 +9593,7 @@ const DATA = {
    "yt": "uFqyNx_Y5fM",
    "fw": "https://bio.to/jhrQxQ",
    "id": "f1a523a2",
+   "cq": "MVの最後で泡になって消えてしまう？",
    "r": "らすとぺーじ"
   },
   {
@@ -9602,6 +9785,7 @@ const DATA = {
    "inf": false,
    "yt": "I2CmewrZDCY",
    "id": "fa47c2bd",
+   "cq": "MVで零が茨の顎を触る？",
    "r": "るーどぅすぷるがとーりー"
   },
   {
@@ -9626,6 +9810,7 @@ const DATA = {
    "inf": false,
    "yt": "4XjnjYKM8EY",
    "id": "8d18c354",
+   "cq": "MVで汗を流す？",
    "r": "げっとざうぃん"
   }
  ],
