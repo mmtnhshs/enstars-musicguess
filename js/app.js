@@ -56,7 +56,7 @@ Q("solo","キャラ個人名義の曲？（1人歌唱でもMaMなどユニット
 const MAIN_UNIT_NAMES = Object.keys(UNITS);
 const OLD_SAME_NAME = new Set(["旧fine","旧Valkyrie"]);
 const PAST_UNITS = new Set(["Double Face","Jin & Akiomi"]);
-Q("unit","ソロ・シャッフル・合同曲・OB歌唱ではなく、現存するユニット名そのもの？（fine,Eden,Knightsなど）", s => {
+Q("unit","ソロ・シャッフル・合同曲・OB歌唱ではなく、歌唱名義が現存するユニット名そのもの？（fine・Eden・Knightsなど）", s => {
   if (s.yamb) return 0.25;                           // Trickstar結成前のスバル・真版
   if (OLD_SAME_NAME.has(s.a)) return 0.5;          // 旧fineなど：同じユニットとも別とも取れる
   if (s.a==="Adam" || s.a==="Eve") return 0.5;      // Edenのサブユニット
