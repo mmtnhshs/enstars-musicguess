@@ -248,14 +248,14 @@ const M = QUESTIONS.map(q => Float32Array.from(SONGS, s => {
 /* ---------- state ---------- */
 let state;
 function reset(){
-  state = { asked:[], rejected:new Set(), phase:"intro", guessIdx:null, guesses:0, qcache:new Map() };
+  state = { asked:[], rejected:new Set(), phase:"intro", guessIdx:null, guesses:0, qcache:new Map(), cqDown:new Map(), cqDoneGo:new Set() };
 }
 reset();
 
 function posterior(){
   const p = new Float64Array(SONGS.length).fill(1);
-  // 「決め打ち続行」の付いていないシート曲は信ぴょう性を少し下げて精査する（事前確率を0.8倍）
-  for (let i=0;i<p.length;i++) if (SONGS[i].cq && !SONGS[i].cqGo) p[i] = 0.8;
+  // 決め手に「わからない／たぶん否定／否定」と答えられた曲（続行なし）は信ぴょう性を下げてある
+  if (state.cqDown) for (const [i, info] of state.cqDown) p[i] *= info.f;
   for (const {qi, ai} of state.asked){
     const row = M[qi], a = ANSWERS[ai];
     for (let i=0;i<p.length;i++) p[i] *= like(row[i], a);
@@ -347,20 +347,27 @@ function decide(p){
   const pSum = p.reduce((x,y)=>x+y,0) || 1;
   let ph = 0; for (const v of p){ const q = v/pSum; if (q > 1e-12) ph -= q*Math.log2(q); }
   const alive1 = Math.max(1, Math.round(Math.pow(2, ph))) <= 1;
-  // 決め手は全曲表示する。「決め打ち続行」の曲は回答にかかわらず必ず決め手を行い、
-  // 続行なしのシート曲は精査を長めにしてから決め手に進む（信ぴょう性も少し下げてある）
+  // 「決め打ち続行」の曲は、決め手にどう答えても（否定・わからない含む）そのまま推定楽曲を表示する
+  if (state.cqDoneGo && state.cqDoneGo.has(topI)) return {guess:topI};
+  // 決め手はシート掲載曲すべて（シート外は自動生成）に出す
   const go = !!SONGS[topI].cqGo;
+  let sec=-1; for (let i=0;i<p.length;i++) if (i!==topI && (sec<0 || p[i]>p[sec])) sec=i;
+  const sepQ = () => (sec >= 0 && p[sec] >= top*0.02 && n < 38) ? separatingQuestion(topI, sec) : -1;
+  // 決め手で信ぴょう性が下がった曲（続行なし）は、追加質問3問で精査してからでないと予想しない
+  const dInfo = state.cqDown && state.cqDown.get(topI);
+  const downed = !!dInfo && (n - dInfo.at) < 3;
   if (alive1){
     if (cq >= 0 && !cqAsked && n < 39) return {ask:cq};
+    if (downed && n < 39){
+      const sq = sepQ();
+      if (sq >= 0) return {ask:sq};
+      if (qi >= 0) return {ask:qi};
+    }
     return {guess:topI};
   }
   const shouldGuess = top >= 0.8 || (n >= 22 && top >= 0.25) || n >= 30 || qi < 0;
   if (!shouldGuess) return {ask:qi};
-  let sec=-1; for (let i=0;i<p.length;i++) if (i!==topI && (sec<0 || p[i]>p[sec])) sec=i;
-  const sepQ = () => (sec >= 0 && p[sec] >= top*0.02 && n < 38) ? separatingQuestion(topI, sec) : -1;
-  // 「決め打ち続行」でないシート曲は、候補が約1曲に絞れるまでは予想せず、質問で精査を続ける
-  const noGo = !!SONGS[topI].cq && !go;
-  if (noGo && n < 39){
+  if (downed && n < 39){
     const sq = sepQ();
     if (sq >= 0) return {ask:sq};
     if (qi >= 0) return {ask:qi};
@@ -580,7 +587,19 @@ function step(){
   if (d.guess !== undefined){ renderGuess(d.guess, p); return; }
   renderQuestion(d.ask, p);
 }
-function answer(qi, ai){ state.asked.push({qi, ai}); step(); }
+function answer(qi, ai){
+  state.asked.push({qi, ai});
+  // 決め手への回答の扱い：続行ありの曲はどう答えてもそのまま予想へ。
+  // 続行なしの曲は「わからない／たぶん否定／否定」なら信ぴょう性を下げて追加質問で精査する
+  if (QUESTIONS[qi].confirm){
+    const si = CONFIRM_Q.indexOf(qi);
+    if (si >= 0){
+      if (SONGS[si].cqGo) state.cqDoneGo.add(si);
+      else if (ai >= 2) state.cqDown.set(si, {f:0.3, at:state.asked.length});
+    }
+  }
+  step();
+}
 function undo(){ state.asked.pop(); step(); }
 function wrongGuess(){
   state.rejected.add(state.guessIdx); state.guesses++;
