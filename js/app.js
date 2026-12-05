@@ -395,8 +395,11 @@ function renderIntro(){
 
 function renderQuestion(qi, p){
   const top = Math.max(...p);
-  let alive = 0; for (const v of p) if (v > 0.01) alive++;
-  const conf = Math.round(top*100);
+  // 候補数は「確率の散らばり具合」から見た実質的な曲数（2^エントロピー）。最初は全曲、絞れるほど1曲に近づく
+  const sum = p.reduce((x,y)=>x+y,0) || 1;
+  let h = 0; for (const v of p){ const q = v/sum; if (q > 1e-12) h -= q*Math.log2(q); }
+  const alive = Math.max(1, Math.round(Math.pow(2, h)));
+  const conf = Math.round(top/sum*100);
   const meter = el("div",{class:"meter", role:"progressbar", "aria-valuenow":String(conf), "aria-valuemin":"0","aria-valuemax":"100","aria-label":"確信度"}, el("i"));
   const answers = el("div",{class:"answers"}, ...ANSWERS.map((a,ai) =>
     el("button",{class:a.cls, id:"ans-"+a.k, onclick:()=>answer(qi,ai)}, a.label)));
@@ -540,9 +543,11 @@ function restart(){ reset(); state.phase="ask"; step(); }
   const typ = {unit:"ユニット曲",solo:"ソロ曲",shuffle:"シャッフル・企画曲",es:"全体曲",vs:"VS曲",collab:"合同曲"};
   const keys = SONGS.map(s => norm(s.t+"|"+s.a+"|"+(s.r||"")+"|"+(Array.isArray(s.s)?s.s.join("|"):"")));
   const show = () => {
+    const raw = input.value.trim().normalize("NFKC").toLowerCase();
     const q = norm(input.value);
-    if (!q){ list.replaceChildren(); count.textContent = ""; return; }
-    const hits = SONGS.filter((s,i) => keys[i].includes(q));
+    if (!raw){ list.replaceChildren(); count.textContent = ""; return; }
+    // 「☆」「♡」など記号だけで探したときは、曲名の記号そのものを探す
+    const hits = q ? SONGS.filter((s,i) => keys[i].includes(q)) : SONGS.filter(s => s.t.normalize("NFKC").toLowerCase().includes(raw));
     count.textContent = hits.length ? hits.length+"曲見つかりました" : "見つかりませんでした（収録されていない曲かもしれません）";
     list.replaceChildren(...hits.slice(0,50).map(s => el("li",{}, el("strong",{}, s.t), el("span",{}, s.a+"・"+typ[s.y]+(s.mv?"・MVあり":"")+(s.sl?"・スタライ披露あり":"")))));
     if (hits.length > 50) list.append(el("li",{class:"more"}, "ほか"+(hits.length-50)+"曲。もう少し絞り込んでください"));
