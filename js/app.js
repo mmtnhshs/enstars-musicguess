@@ -45,7 +45,7 @@ const OVERRIDE_Q = {
   th_color:  {"Unpredictable Reincarnation":0},
   th_sky:    {"虹色のSeasons":0, "Hoppin' Season♪":0, "Smiling Flower's Season!":0, "Sleeper Mystery Train":0, "風早先輩の懺悔室！〜迷えるＥＳアイドル版〜":0},
   th_sweet:  {"SAKE OF LOVE":0},
-  th_journey:{"ALWAYS HERO!":0},
+  th_journey:{"ALWAYS HERO!":0, "Wandering Clown":0.5},
   th_unitname:{"天下無敵☆メテオレンジャー！":0.5, "Mellow Addiction":0.5, "Be My Princess♡":0.5},
 };
 function Q(id, text, f){
