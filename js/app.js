@@ -566,7 +566,7 @@ function reveal(i){
 /* ---------- share ---------- */
 // 公開先のURL。空のままなら、今開いているページのURLを使う
 const SITE_URL = "https://mmtnhshs.github.io/enstars-musicguess/";
-const SHARE_TAG = "あんスタ楽曲当てゲーム";
+const SHARE_TAG = "ENST楽曲当てゲーム";
 function pageUrl(){ return SITE_URL || (location.origin + location.pathname); }
 // 曲ごとのシェア用ページ（s/曲ID.html）。そのページに曲ごとのカード画像が設定されている
 function songShareUrl(s){ return SITE_URL ? SITE_URL + "s/" + s.id + ".html" : pageUrl(); }
