@@ -186,6 +186,12 @@ const like = (f, a) => f*a.pT + (1-f)*a.pF;
 const CONFIRM_STOP = new Set(["the","and","for","you","your","with","love","star","stars","new","all","one","our","not","are","its","dear","song","heart","night","dream","sweet","happy","party","world","smile","light","days","day","moon","magic"]);
 const NORM_T = SONGS.map(s => s.t.normalize("NFKC").toLowerCase());
 const CONFIRM_Q = SONGS.map((s, si) => {
+  if (s.cq){
+    // 用意された決め手質問。同じ質問文の曲はまとめて「はい」、ほかの曲は「どちらとも」
+    const yes = s.cqinv ? 0 : 1;
+    QUESTIONS.push({id:"confirm:"+si, text:s.cq, f: x => x.cq === s.cq ? yes : 0.5, confirm:true});
+    return QUESTIONS.length-1;
+  }
   const nt = s.t.normalize("NFKC");
   const raw = [];
   for (const m of nt.matchAll(/[A-Za-z][A-Za-z'’]{2,}|[0-9]{3,}|[\u4E00-\u9FFF々]{2,}|[\u30A0-\u30FFー]{3,}|[\u3040-\u309F]{3,}/g)){
