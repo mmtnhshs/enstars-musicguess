@@ -1417,7 +1417,7 @@ const DATA = {
   {
    "t": "Rainbow Stairway",
    "a": "Jin & Akiomi",
-   "y": "unit",
+   "y": "shuffle",
    "s": [
     "佐賀美陣",
     "椚章臣"
@@ -1433,7 +1433,7 @@ const DATA = {
   {
    "t": "Sentimental Liars",
    "a": "Jin & Akiomi",
-   "y": "unit",
+   "y": "shuffle",
    "s": [
     "佐賀美陣",
     "椚章臣"
@@ -3109,7 +3109,7 @@ const DATA = {
   {
    "t": "あんさんぶる体操!!",
    "a": "Jin & Akiomi",
-   "y": "unit",
+   "y": "shuffle",
    "s": [
     "佐賀美陣",
     "椚章臣"
@@ -3126,7 +3126,7 @@ const DATA = {
   {
    "t": "輝きの中で",
    "a": "Jin & Akiomi",
-   "y": "unit",
+   "y": "shuffle",
    "s": [
     "佐賀美陣",
     "椚章臣"
@@ -8221,7 +8221,7 @@ const DATA = {
   {
    "t": "ハナニナレ！",
    "a": "Jin & Akiomi",
-   "y": "unit",
+   "y": "shuffle",
    "s": [
     "佐賀美陣",
     "椚章臣"
@@ -8238,7 +8238,7 @@ const DATA = {
   {
    "t": "UNFADING",
    "a": "Jin & Akiomi",
-   "y": "unit",
+   "y": "shuffle",
    "s": [
     "佐賀美陣",
     "椚章臣"
@@ -8387,7 +8387,7 @@ const DATA = {
    "ytm": true,
    "fw": "https://bio.to/LAw0EL",
    "id": "6d2dcd19",
-   "r": null
+   "r": "すてぃるふれいむ"
   },
   {
    "t": "旅するユリシス",
@@ -8427,7 +8427,7 @@ const DATA = {
    "yt": "AB0jePjdmjI",
    "fw": "https://bio.to/BEBBs9",
    "id": "377cca99",
-   "r": null
+   "r": "むじかゔぃーた"
   },
   {
    "t": "Noble Breath",
@@ -8446,7 +8446,7 @@ const DATA = {
    "ytm": true,
    "fw": "https://bio.to/3FOpym",
    "id": "309bc5a0",
-   "r": null
+   "r": "のーぶるぶれす"
   },
   {
    "t": "コトノハカンタービレ",
@@ -8486,7 +8486,7 @@ const DATA = {
    "ytm": true,
    "fw": "https://bio.to/lkelZt",
    "id": "e5b875cc",
-   "r": null
+   "r": "ぽいずんりぼん"
   },
   {
    "t": "Light on the Orbit",
@@ -8504,7 +8504,7 @@ const DATA = {
    "yt": "yjB-zuXm4os",
    "fw": "https://bio.to/OvEkvZ",
    "id": "31203c0f",
-   "r": null
+   "r": "らいとおんじおーびっと"
   },
   {
    "t": "Spicy Smoothie",
@@ -8523,7 +8523,7 @@ const DATA = {
    "ytm": true,
    "fw": "https://bio.to/ad8UFO",
    "id": "cc4365d2",
-   "r": null
+   "r": "すぱいしーすむーじー"
   },
   {
    "t": "Secret Masquerade",
@@ -8545,7 +8545,7 @@ const DATA = {
    "yt": "C1GYVPsKa94",
    "fw": "https://bio.to/rMeXBD",
    "id": "d32f69ed",
-   "r": null
+   "r": "しーくれっとますかれーど"
   },
   {
    "t": "BUBBLE GUM DANCE",
@@ -8566,7 +8566,7 @@ const DATA = {
    "yt": "EXM5sNqN5rA",
    "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
    "id": "d256bb20",
-   "r": null
+   "r": "ばぶるがむだんす"
   },
   {
    "t": "Femme fatale",
@@ -8586,7 +8586,7 @@ const DATA = {
    "inf": false,
    "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
    "id": "893c3371",
-   "r": null
+   "r": "ふぁむふぁたーる"
   },
   {
    "t": "I wanna show the gritty glitter",
@@ -8606,7 +8606,7 @@ const DATA = {
    "inf": false,
    "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
    "id": "c9d6089a",
-   "r": null
+   "r": "あいわなしょうざぐりてぃぐりったー"
   },
   {
    "t": "Aquarium",
@@ -8626,7 +8626,7 @@ const DATA = {
    "inf": false,
    "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
    "id": "bc89ab2a",
-   "r": null
+   "r": "あくありうむ"
   },
   {
    "t": "ボクはキャンディポット",
@@ -8723,7 +8723,7 @@ const DATA = {
    "yt": "iuG-c9JMIyM",
    "fw": "https://bio.to/cvhc0f",
    "id": "00038322",
-   "r": null
+   "r": "こーるゆあねーむ"
   },
   {
    "t": "CIVIL WAR",
@@ -8749,7 +8749,7 @@ const DATA = {
    "yt": "0rFErpcTRv4",
    "fw": "https://bio.to/u47VuQ",
    "id": "645503ad",
-   "r": null
+   "r": "しびるうぉー"
   },
   {
    "t": "エヴリシング・エヴリウェア！",
@@ -8789,7 +8789,7 @@ const DATA = {
    "yt": "uCk8YQLWzZ0",
    "fw": "https://bio.to/wmEpqO",
    "id": "3b569a06",
-   "r": null
+   "r": "れっどがーでん"
   },
   {
    "t": "唯我雅の花道を",
@@ -8833,7 +8833,7 @@ const DATA = {
    "yt": "mfJN1L0KbVE",
    "fw": "https://bio.to/xJlJRW",
    "id": "b4ab3888",
-   "r": null
+   "r": "あんばらんすどとらいあんぐる"
   },
   {
    "t": "Di Di Da Da Di Di Da Da",
@@ -8850,7 +8850,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/bmUgma",
    "id": "79fac8b6",
-   "r": null
+   "r": "でぃでぃだだでぃでぃだだ"
   },
   {
    "t": "EMBRACE",
@@ -8871,7 +8871,7 @@ const DATA = {
    "yt": "9vrZDGQDg6Y",
    "fw": "https://bio.to/POBcZM",
    "id": "24a646c3",
-   "r": null
+   "r": "えんぶれいす"
   },
   {
    "t": "Sanctuaire du Lys Noir",
@@ -8888,7 +8888,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/XisMci",
    "id": "b63ebb4f",
-   "r": null
+   "r": "さんくちゅえーるでゅりすのわーる"
   },
   {
    "t": "The・プリティカルパレード♪",
@@ -8913,7 +8913,7 @@ const DATA = {
    "inf": false,
    "yt": "DvbhRbc7xkk",
    "id": "426434db",
-   "r": null
+   "r": "ざぷりてぃかるぱれーど"
   },
   {
    "t": "ココロベクトル",
@@ -8949,7 +8949,7 @@ const DATA = {
    "yt": "nnFB3p1dw88",
    "fw": "https://bio.to/JLcbSv",
    "id": "271125bb",
-   "r": null
+   "r": "すぷらっしんぐわーるぷーる"
   },
   {
    "t": "FACES",
@@ -8966,7 +8966,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/TShZbu",
    "id": "489552d0",
-   "r": null
+   "r": "ふぇいせず"
   },
   {
    "t": "Stranger's Sun",
@@ -8989,7 +8989,7 @@ const DATA = {
    "inf": false,
    "yt": "FD0dkuLEzcU",
    "id": "7f6ae373",
-   "r": null
+   "r": "すとれんじゃーずさん"
   },
   {
    "t": "Kitten Homie",
@@ -9006,7 +9006,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/T0Ud2M",
    "id": "6ee58d17",
-   "r": null
+   "r": "きってんほーみー"
   },
   {
    "t": "BREAK THE NORM",
@@ -9028,7 +9028,7 @@ const DATA = {
    "yt": "i1IeH3mpxP0",
    "fw": "https://bio.to/9nGovB",
    "id": "c23a4211",
-   "r": null
+   "r": "ぶれいくざのーむ"
   },
   {
    "t": "WAGAMAMA→DADAISM",
@@ -9045,7 +9045,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/3BbUOD",
    "id": "980fb2c9",
-   "r": null
+   "r": "わがままだだいずむ"
   },
   {
    "t": "E.V.O.L.U.T.I.O.N.",
@@ -9069,7 +9069,7 @@ const DATA = {
    "inf": false,
    "yt": "ZwFEtvdpo0U",
    "id": "388fe2ce",
-   "r": null
+   "r": "えゔぉりゅーしょん"
   },
   {
    "t": "熱視線DAZZLING☆",
@@ -9107,7 +9107,7 @@ const DATA = {
    "yt": "M8optlgC83k",
    "fw": "https://bio.to/UZ4tLn",
    "id": "60f57810",
-   "r": null
+   "r": "らんぶりんぐむーん"
   },
   {
    "t": "夢想のDesert Wine",
@@ -9163,7 +9163,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/N5AHTa",
    "id": "df29415e",
-   "r": null
+   "r": "えすこーとゆー"
   },
   {
    "t": "Nightmare Syndrome♡",
@@ -9184,7 +9184,7 @@ const DATA = {
    "yt": "oXZvmsHx8gE",
    "fw": "https://www.sonymusic.co.jp/artist/SpecialforPrincess/",
    "id": "1d0386b4",
-   "r": null
+   "r": "ないとめあしんどろーむ"
   },
   {
    "t": "催花雨の片道切符",
@@ -9233,7 +9233,7 @@ const DATA = {
    "yt": "pqMDHP-Uu-Q",
    "fw": "https://bio.to/cfz3z8",
    "id": "4a421fb0",
-   "r": null
+   "r": "ふぁいといずおんりーふぇいと"
   },
   {
    "t": "プロローグのそのあとへ",
@@ -9275,7 +9275,7 @@ const DATA = {
    "inf": false,
    "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
    "id": "9d5135d7",
-   "r": null
+   "r": "べってぃんぐおんゆー"
   },
   {
    "t": "Sugar Rush",
@@ -9292,7 +9292,7 @@ const DATA = {
    "inf": false,
    "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
    "id": "095ab1ba",
-   "r": null
+   "r": "しゅがーらっしゅ"
   },
   {
    "t": "In the Mood of Moon Light",
@@ -9309,7 +9309,7 @@ const DATA = {
    "inf": false,
    "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
    "id": "82c72ca5",
-   "r": null
+   "r": "いんざむーどおぶむーんらいと"
   },
   {
    "t": "Bittersweet Kiss",
@@ -9326,7 +9326,7 @@ const DATA = {
    "inf": false,
    "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
    "id": "640252da",
-   "r": null
+   "r": "びたーすいーときす"
   },
   {
    "t": "ペルソナアビス",
@@ -9372,7 +9372,7 @@ const DATA = {
    "yt": "baO4j9d4Iu8",
    "fw": "https://nex-tone.link/zdc4cg52m2",
    "id": "c5a5e185",
-   "r": null
+   "r": "ぶくぶにゅーすたーず"
   },
   {
    "t": "Psyche’s Butterfly",
@@ -9393,7 +9393,7 @@ const DATA = {
    "yt": "5uUbb7qZhMU",
    "fw": "https://fwinc.lnk.to/KJkMo6",
    "id": "49f2c41a",
-   "r": null
+   "r": "さいけーずばたふらい"
   },
   {
    "t": "ラスト・ページ",
@@ -9432,7 +9432,7 @@ const DATA = {
    "yt": "V4zVQFftb4M",
    "fw": "https://bio.to/Ek40y1",
    "id": "341754cb",
-   "r": null
+   "r": "はおらび"
   },
   {
    "t": "Dandelion",
@@ -9449,7 +9449,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/InBFIO",
    "id": "18154403",
-   "r": null
+   "r": "だんでらいおん"
   },
   {
    "t": "FLOWERY ERA",
@@ -9466,7 +9466,7 @@ const DATA = {
    "inf": false,
    "fw": "https://bio.to/mkE6qC",
    "id": "454f1637",
-   "r": null
+   "r": "ふらわりーえら"
   },
   {
    "t": "雨音のpirouette",
@@ -9561,7 +9561,7 @@ const DATA = {
    "yt": "FyWAL7BHZFk",
    "fw": "https://bio.to/dkZNzq",
    "id": "eb9ccb7e",
-   "r": null
+   "r": "おんりーゆあすたーず"
   },
   {
    "t": "ONLY YOUR STARS!（スバル・真ver.）",
@@ -9577,7 +9577,7 @@ const DATA = {
    "inf": false,
    "yamb": true,
    "id": "019bde26",
-   "r": null
+   "r": "おんりーゆあすたーず"
   },
   {
    "t": "Ludus Purgatorii",
@@ -9602,7 +9602,7 @@ const DATA = {
    "inf": false,
    "yt": "I2CmewrZDCY",
    "id": "fa47c2bd",
-   "r": null
+   "r": "るーどぅすぷるがとーりー"
   },
   {
    "t": "GET THE WIN",
@@ -9626,7 +9626,7 @@ const DATA = {
    "inf": false,
    "yt": "4XjnjYKM8EY",
    "id": "8d18c354",
-   "r": null
+   "r": "げっとざうぃん"
   }
  ],
  "units": {
