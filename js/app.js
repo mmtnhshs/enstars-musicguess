@@ -322,9 +322,12 @@ let NO_RANDOM = false;
 // 予想する前に、2番手の候補と見分けられる質問が残っていればそれを先に聞く（当てずっぽうの2択予想を避ける）
 function separatingQuestion(a, b){
   const asked = new Set(state.asked.map(x=>x.qi));
+  // 「〇で始まる？」に はい（たぶんそう含む）と答えた系統は答えが決まっているので、見分け質問でも出さない
+  const settled = new Set(state.asked.filter(x => x.ai <= 1).map(x => QUESTIONS[x.qi].id.split(":")[0]).filter(f => f==="row" || f==="first"));
   let best=-1, bestD=0.49;
   for (let qi=0; qi<QUESTIONS.length; qi++){
     if (asked.has(qi) || QUESTIONS[qi].confirm) continue;
+    if (settled.has(QUESTIONS[qi].id.split(":")[0])) continue;
     const d = Math.abs(M[qi][a]-M[qi][b]);
     if (d > bestD){ bestD=d; best=qi; }
   }
