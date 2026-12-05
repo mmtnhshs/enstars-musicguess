@@ -77,7 +77,7 @@ Q("sym","曲名に「☆」「♡」「!」などの記号が入っている？"
 const firstCh = s => s.t.normalize("NFKC").replace(/^[=√(（「『\s]+/,"").charAt(0);
 const isLatin = s => /[A-Za-z0-9]/.test(firstCh(s));
 const KW = (re) => s => re.test(s.t.normalize("NFKC")) ? 1 : 0;
-Q("az","曲名がアルファベットで始まり、最初の文字がA〜Mのどれか？", s => isLatin(s) && /[A-Ma-m0-9]/.test(firstCh(s)) ? 1 : 0);
+Q("az","曲名がアルファベットで始まり、最初の文字がA〜Mのどれか？", s => isLatin(s) && /[A-Ma-m]/.test(firstCh(s)) ? 1 : 0);
 Q("kana","曲名が日本語で始まり、読みが「あ行〜さ行」のどれかで始まる？", s => {
   if (isLatin(s)) return 0;
   if (!s.r) return 0.5;
@@ -357,6 +357,13 @@ function decide(p){
   if (!shouldGuess) return {ask:qi};
   let sec=-1; for (let i=0;i<p.length;i++) if (i!==topI && (sec<0 || p[i]>p[sec])) sec=i;
   const sepQ = () => (sec >= 0 && p[sec] >= top*0.02 && n < 38) ? separatingQuestion(topI, sec) : -1;
+  // 「決め打ち続行」でないシート曲は、候補が約1曲に絞れるまでは予想せず、質問で精査を続ける
+  const noGo = !!SONGS[topI].cq && !go;
+  if (noGo && n < 39){
+    const sq = sepQ();
+    if (sq >= 0) return {ask:sq};
+    if (qi >= 0) return {ask:qi};
+  }
   // 「決め打ち続行」の曲は、見分け質問を先に片付けてから決め手を「最後の決め打ち」として出す。
   // それ以外の曲は決め手を出さず、見分け質問で精査してから予想する
   if (go && cq >= 0 && !cqAsked){
