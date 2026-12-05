@@ -338,10 +338,17 @@ function decide(p){
   const top = p[topI], n = state.asked.length;
   if (state.guesses >= 4 || n >= 40 || top === 0) return {giveup:true};
   const qi = bestQuestion(p);
-  const shouldGuess = top >= 0.8 || (n >= 22 && top >= 0.25) || n >= 30 || qi < 0;
-  if (!shouldGuess) return {ask:qi};
   const cq = CONFIRM_Q[topI];
   const cqAsked = cq >= 0 && state.asked.some(x => x.qi === cq);
+  // 候補が実質1曲（画面表示の「候補 約1曲」＝2^エントロピーの四捨五入が1）まで絞れたら、
+  // 通常質問や見分け質問より先に決め手へ移る。決め手に答えたら即予想する
+  const pSum = p.reduce((x,y)=>x+y,0) || 1;
+  let ph = 0; for (const v of p){ const q = v/pSum; if (q > 1e-12) ph -= q*Math.log2(q); }
+  const alive1 = Math.max(1, Math.round(Math.pow(2, ph))) <= 1;
+  if (alive1 && cq >= 0 && !cqAsked && n < 39) return {ask:cq};
+  if (alive1 && cq >= 0 && cqAsked) return {guess:topI};
+  const shouldGuess = top >= 0.8 || (n >= 22 && top >= 0.25) || n >= 30 || qi < 0;
+  if (!shouldGuess) return {ask:qi};
   let sec=-1; for (let i=0;i<p.length;i++) if (i!==topI && (sec<0 || p[i]>p[sec])) sec=i;
   const sepQ = () => (sec >= 0 && p[sec] >= top*0.02 && n < 38) ? separatingQuestion(topI, sec) : -1;
   // 決め手の質問は全曲「最後の決め打ち」にする：
