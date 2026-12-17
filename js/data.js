@@ -9812,6 +9812,104 @@ const DATA = {
    "id": "8d18c354",
    "cq": "MVで汗を流す？",
    "r": "げっとざうぃん"
+  },
+  {
+   "t": "きみはおんりぃ、わんっ♡",
+   "a": "Special for Princess!",
+   "y": "unit",
+   "s": [
+    "エス",
+    "カンナ",
+    "ユメ",
+    "ライカ"
+   ],
+   "u": [
+    "Special for Princess!"
+   ],
+   "mv": false,
+   "sl": false,
+   "inf": false,
+   "fw": "https://www.sonymusic.co.jp/artist/SpecialforPrincess/",
+   "id": "df159170",
+   "r": "きみはおんりぃわんっ"
+  },
+  {
+   "t": "聖夜のギフトは欲張りに♥",
+   "a": "Special for Princess!",
+   "y": "unit",
+   "s": [
+    "エス",
+    "カンナ",
+    "ユメ",
+    "ライカ"
+   ],
+   "u": [
+    "Special for Princess!"
+   ],
+   "mv": false,
+   "sl": false,
+   "inf": false,
+   "fw": "https://www.sonymusic.co.jp/artist/SpecialforPrincess/",
+   "id": "7fcca070",
+   "r": "せいやのぎふとはよくばりに"
+  },
+  {
+   "t": "ハピ・ム・CHU♡",
+   "a": "Special for Princess!",
+   "y": "unit",
+   "s": [
+    "エス",
+    "カンナ",
+    "ユメ",
+    "ライカ"
+   ],
+   "u": [
+    "Special for Princess!"
+   ],
+   "mv": false,
+   "sl": false,
+   "inf": false,
+   "fw": "https://www.sonymusic.co.jp/artist/SpecialforPrincess/",
+   "id": "4219550a",
+   "r": "はぴむちゅ"
+  },
+  {
+   "t": "non Stop non Step!",
+   "a": "エス",
+   "y": "solo",
+   "s": [
+    "エス"
+   ],
+   "u": [
+    "Special for Princess!"
+   ],
+   "mv": false,
+   "sl": false,
+   "inf": false,
+   "fw": "https://bio.to/NsfZzV",
+   "id": "3a5168ae",
+   "r": "のんすとっぷのんすてっぷ"
+  },
+  {
+   "t": "白銀の誓願",
+   "a": "紅月",
+   "y": "unit",
+   "s": [
+    "蓮巳敬人",
+    "鬼龍紅郎",
+    "神崎颯馬",
+    "滝維吹"
+   ],
+   "u": [
+    "紅月"
+   ],
+   "mv": true,
+   "sl": false,
+   "inf": false,
+   "yt": "M8Or2AaIO1k",
+   "fw": "https://bio.to/zGwCud",
+   "id": "4bf34e75",
+   "r": "はくぎんのせいがん"
   }
  ],
  "units": {
