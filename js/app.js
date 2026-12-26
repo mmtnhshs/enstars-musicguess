@@ -210,6 +210,8 @@ const CONFIRM_Q = SONGS.map((s, si) => {
     QUESTIONS.push({id:"confirm:"+si, text:s.cq, yes:s.cqYes, no:s.cqNo, f: s.cqFree ? (x => 0.5) : (x => x.cq === s.cq ? yes : 0.5), confirm:true});
     return QUESTIONS.length-1;
   }
+  // ソロ曲は決め打ち質問なし（シートでも用意していない）。曲名の単語からの自動生成もしない
+  if (s.y === "solo") return -1;
   const nt = s.t.normalize("NFKC");
   const raw = [];
   for (const m of nt.matchAll(/[A-Za-z][A-Za-z'’]{2,}|[0-9]{3,}|[\u4E00-\u9FFF々]{2,}|[\u30A0-\u30FFー]{3,}|[\u3040-\u309F]{3,}/g)){
