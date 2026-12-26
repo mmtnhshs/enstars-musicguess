@@ -16,7 +16,7 @@ const MAIN_CHARS = new Set(Object.entries(UNITS).filter(([u])=>!["MELLOW DEAR US
 document.getElementById("songCount").textContent = SONGS.length;
 
 /* ---------- attribute functions: probability (0..1) that the statement is true for a song ---------- */
-const JP = /[぀-ヿ一-鿿]/;
+const JP = /[\u3041-\u309F\u30A1-\u30FA\u30FC-\u30FF\u4E00-\u9FFF\u3005]/;  // 中黒「・」だけでは日本語扱いにしない
 const SYM = /[☆★♡♥♪!！?？◎＊*→⇄∞×↑＆&]/;
 function hasChar(s, c){
   if (s.mc && c in s.mc) return s.mc[c];
