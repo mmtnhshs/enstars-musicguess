@@ -286,10 +286,13 @@ function bestQuestion(p){
   const usedFamily = new Set(state.asked.map(x => QUESTIONS[x.qi].id.split(":")[0]).filter(f => f==="row" || f==="first"));
   // 「Aで始まる？」に はい と答えたあとに「Dで始まる？」のような、答えが決まっている質問は出さない
   const settledFamily = new Set(state.asked.filter(x => x.ai <= 1).map(x => QUESTIONS[x.qi].id.split(":")[0]).filter(f => f==="row" || f==="first"));
+  for (let pass=0; pass<2 && best<0; pass++){
+  // 1周目は使用済みの系統（〇で始まる？／〇行で始まる？）を出さない。ほかに候補を動かせる質問がないときだけ2周目で許す
+  if (pass===1 && alive > 5) break;
   for (let qi=0; qi<QUESTIONS.length; qi++){
     if (askedSet.has(qi) || QUESTIONS[qi].confirm) continue;
     const fam = QUESTIONS[qi].id.split(":")[0];
-    if (usedFamily.has(fam) && alive > 5) continue;
+    if (pass===0 && usedFamily.has(fam)) continue;
     if (settledFamily.has(fam)) continue;
     const row = M[qi];
     if (plaus.length > 1){
@@ -307,6 +310,7 @@ function bestQuestion(p){
     // normalize by mass of the 4 answers considered
     scored.push([qi, exp]);
     if (exp < bestScore - 1e-9){ bestScore = exp; best = qi; }
+  }
   }
   // 最初の3問は、情報量がほぼ同じくらい良い質問（最良との差0.5bit以内・上位12問）からランダムに選ぶ。
   // 同じ回答の流れでは同じ質問を出す（戻る→同じ質問）ために、回答の並びごとに選んだ結果を覚えておく。
@@ -330,12 +334,18 @@ function separatingQuestion(a, b){
   const asked = new Set(state.asked.map(x=>x.qi));
   // 「〇で始まる？」に はい（たぶんそう含む）と答えた系統は答えが決まっているので、見分け質問でも出さない
   const settled = new Set(state.asked.filter(x => x.ai <= 1).map(x => QUESTIONS[x.qi].id.split(":")[0]).filter(f => f==="row" || f==="first"));
+  // 一度使った系統（〇で始まる？／〇行で始まる？）は、ほかに見分けられる質問がないときだけ使う（乱れ打ち防止）
+  const used = new Set(state.asked.map(x => QUESTIONS[x.qi].id.split(":")[0]).filter(f => f==="row" || f==="first"));
   let best=-1, bestD=0.49;
-  for (let qi=0; qi<QUESTIONS.length; qi++){
-    if (asked.has(qi) || QUESTIONS[qi].confirm) continue;
-    if (settled.has(QUESTIONS[qi].id.split(":")[0])) continue;
-    const d = Math.abs(M[qi][a]-M[qi][b]);
-    if (d > bestD){ bestD=d; best=qi; }
+  for (let pass=0; pass<2 && best<0; pass++){
+    for (let qi=0; qi<QUESTIONS.length; qi++){
+      if (asked.has(qi) || QUESTIONS[qi].confirm) continue;
+      const fam = QUESTIONS[qi].id.split(":")[0];
+      if (settled.has(fam)) continue;
+      if (pass===0 && used.has(fam)) continue;
+      const d = Math.abs(M[qi][a]-M[qi][b]);
+      if (d > bestD){ bestD=d; best=qi; }
+    }
   }
   return best;
 }
@@ -346,12 +356,16 @@ function fallbackQuestion(p){
   const pSum = p.reduce((x,y)=>x+y,0) || 1;
   const plaus = []; for (let i=0;i<p.length;i++) if (p[i]/pSum >= 0.01) plaus.push(i);
   if (plaus.length < 2) return -1;
+  const used = new Set(state.asked.map(x => QUESTIONS[x.qi].id.split(":")[0]).filter(f => f==="row" || f==="first"));
   let best=-1, bestD=0;
-  for (let qi=0; qi<QUESTIONS.length; qi++){
-    if (asked.has(qi) || QUESTIONS[qi].confirm) continue;
-    const row = M[qi];
-    let lo=1, hi=0; for (const i of plaus){ if (row[i]<lo) lo=row[i]; if (row[i]>hi) hi=row[i]; }
-    if (hi-lo > bestD){ bestD = hi-lo; best = qi; }
+  for (let pass=0; pass<2 && best<0; pass++){
+    for (let qi=0; qi<QUESTIONS.length; qi++){
+      if (asked.has(qi) || QUESTIONS[qi].confirm) continue;
+      if (pass===0 && used.has(QUESTIONS[qi].id.split(":")[0])) continue;
+      const row = M[qi];
+      let lo=1, hi=0; for (const i of plaus){ if (row[i]<lo) lo=row[i]; if (row[i]>hi) hi=row[i]; }
+      if (hi-lo > bestD){ bestD = hi-lo; best = qi; }
+    }
   }
   return best;
 }
