@@ -22,7 +22,10 @@
 .level span{font-size:13px;color:var(--muted);font-weight:400}
 .qchoices{display:flex;flex-direction:column;gap:8px}
 .qchoices button{text-align:left;padding:12px 16px;line-height:1.6}
-.lastans{margin:0;padding:8px 12px;border-radius:6px;background:var(--accent-weak);font-size:14px}
+.qhist{background:var(--accent-weak);border-radius:6px;padding:4px 12px}
+.qhist li:last-child{border-bottom:0}
+.qchoices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:520px){.qchoices{grid-template-columns:1fr}}
 .nav{margin:0;font-size:13px}
 </style>
 </head>
@@ -36,11 +39,6 @@
   <section class="stage" id="stage" aria-live="polite"><p class="lead">読み込み中…</p></section>
 
   <section class="panel" id="candPanel" hidden></section>
-
-  <section class="panel" id="historyPanel" hidden>
-    <h2>これまでの質問</h2>
-    <ol class="history" id="history"></ol>
-  </section>
 
   <footer class="note">
     <p class="nav"><a href="./">あんスタ楽曲当てゲーム（思い浮かべた曲をサイトが当てる）はこちら</a></p>
