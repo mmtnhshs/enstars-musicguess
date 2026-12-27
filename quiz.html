@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>あんスタ楽曲当てクイズ｜質問を選んで、サイトが選んだ曲を当てる（あんさんぶるスターズ！！）</title>
+<meta name="description" content="サイトがランダムに選んだあんスタ（あんさんぶるスターズ！！）の1曲を、4択の質問を選びながら当てるファンメイドのクイズ。難易度は「MVありのみ」「ユニット曲のみ」「ソロ曲を含む全曲」から選べます。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://mmtnhshs.github.io/enstars-musicguess/quiz.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="あんスタ楽曲当てゲーム">
+<meta property="og:title" content="あんスタ楽曲当てクイズ">
+<meta property="og:description" content="サイトが選んだあんスタの1曲を、質問を選んで当てよう。">
+<meta property="og:url" content="https://mmtnhshs.github.io/enstars-musicguess/quiz.html">
+<meta property="og:image" content="https://mmtnhshs.github.io/enstars-musicguess/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.levels{display:flex;flex-direction:column;gap:8px}
+.level{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:16px}
+.level strong{font-size:16px}
+.level span{font-size:13px;color:var(--muted);font-weight:400}
+.qchoices{display:flex;flex-direction:column;gap:8px}
+.qchoices button{text-align:left;padding:12px 16px;line-height:1.6}
+.lastans{margin:0;padding:8px 12px;border-radius:6px;background:var(--accent-weak);font-size:14px}
+.nav{margin:0;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>あんスタ楽曲当てクイズ</h1>
+    <p class="sub">サイトがランダムに選んだ1曲を、質問を選びながら当てます。</p>
+  </header>
+
+  <section class="stage" id="stage" aria-live="polite"><p class="lead">読み込み中…</p></section>
+
+  <section class="panel" id="candPanel" hidden></section>
+
+  <section class="panel" id="historyPanel" hidden>
+    <h2>これまでの質問</h2>
+    <ol class="history" id="history"></ol>
+  </section>
+
+  <footer class="note">
+    <p class="nav"><a href="./">あんスタ楽曲当てゲーム（思い浮かべた曲をサイトが当てる）はこちら</a></p>
+    <p>曲データと質問の判定は「あんスタ楽曲当てゲーム」と同じです（コラボ楽曲とカバー曲は除く）。歌唱キャラは公式・フロンティアワークスなどから集めたファン調べのデータです。</p>
+    <p>「〇〇のメンバー」「〇〇（事務所）のアイドル」の質問は今の所属で判定します。「MV」はあんスタMusicでゲーム内MVが見られる曲、「スタライ」はDREAM LIVE 1st〜10thのセットリストで判定しています。</p>
+    <p>答えが「たぶん」「どちらとも」になる質問もあります。その場合は、判定がはっきり反対の曲だけが候補から外れます。</p>
+    <p class="credit">制作者：<a href="https://x.com/enstars_ss" target="_blank" rel="noopener">@enstars_ss</a></p>
+  </footer>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>
