@@ -9910,6 +9910,49 @@ const DATA = {
    "fw": "https://bio.to/zGwCud",
    "id": "4bf34e75",
    "r": "はくぎんのせいがん"
+  },
+  {
+   "t": "Gratitude Resonance",
+   "a": "Knights",
+   "y": "unit",
+   "s": [
+    "月永レオ",
+    "瀬名泉",
+    "朔間凛月",
+    "鳴上嵐",
+    "朱桜司"
+   ],
+   "u": [
+    "Knights"
+   ],
+   "mv": true,
+   "sl": false,
+   "inf": false,
+   "yt": "ERoBJH6z5l8",
+   "fw": "https://lnk.to/K_GR_ESWTS",
+   "id": "134fb23e",
+   "r": "ぐらてぃちゅーどれぞなんす"
+  },
+  {
+   "t": "Spin",
+   "a": "MELLOW DEAR US",
+   "y": "unit",
+   "s": [
+    "小鹿ジュイス",
+    "円果望見",
+    "久遠舞珠",
+    "甘楽チトセ"
+   ],
+   "u": [
+    "MELLOW DEAR US"
+   ],
+   "mv": true,
+   "sl": false,
+   "inf": false,
+   "yt": "M1nP9pheR_E",
+   "fw": "https://www.sonymusic.co.jp/artist/MELLOWDEARUS/",
+   "id": "4a6c11ab",
+   "r": "すぴん"
   }
  ],
  "units": {
