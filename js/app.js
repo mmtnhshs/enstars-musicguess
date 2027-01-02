@@ -370,6 +370,7 @@ function fallbackQuestion(p){
   }
   return best;
 }
+const SURE_TOP = 0.9;
 function decide(p){
   let topI = 0; for (let i=1;i<p.length;i++) if (p[i]>p[topI]) topI=i;
   const top = p[topI], n = state.asked.length;
@@ -381,7 +382,8 @@ function decide(p){
   // 通常質問や見分け質問より先に決め手へ移る。決め手に答えたら即予想する
   const pSum = p.reduce((x,y)=>x+y,0) || 1;
   let ph = 0; for (const v of p){ const q = v/pSum; if (q > 1e-12) ph -= q*Math.log2(q); }
-  const alive1 = Math.max(1, Math.round(Math.pow(2, ph))) <= 1;
+  // 1位の確率が SURE_TOP 以上のときも同じ扱い（前の回答ともう矛盾している曲を消すだけの見分け質問を省く）
+  const alive1 = Math.max(1, Math.round(Math.pow(2, ph))) <= 1 || top/pSum >= SURE_TOP;
   // 「決め打ち続行」の曲は、決め手にどう答えても（否定・わからない含む）そのまま推定楽曲を表示する
   if (state.cqDoneGo && state.cqDoneGo.has(topI)) return {guess:topI};
   // 決め手はシート掲載曲すべて（シート外は自動生成）に出す
