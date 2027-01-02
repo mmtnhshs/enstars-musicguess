@@ -4837,7 +4837,7 @@ const DATA = {
   },
   {
    "t": "Have you been naughty or nice?",
-   "a": "Flambé",
+   "a": "Flambé！",
    "y": "shuffle",
    "s": [
     "天城燐音",
